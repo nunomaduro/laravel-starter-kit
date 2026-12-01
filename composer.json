@@ -64,6 +64,7 @@
         "post-update-cmd": [
             "@php artisan vendor:publish --tag=laravel-assets --ansi --force",
             "@php artisan clear",
+            "@putenv BOOST_PHP_EXECUTABLE_PATH=ddev php",
             "@php artisan boost:update --no-discover",
             "@update:requirements"
         ],
